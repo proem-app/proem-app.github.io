@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Proem</title>
+  <meta name="description" content="Proem privacy policy: 100% on-device processing, zero accounts, zero tracking, and Data Not Collected.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/icon-light.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../">
+        <picture>
+          <source srcset="../assets/icon-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="../assets/icon-light.png" alt="Proem icon">
+        </picture>
+        <span class="brand-name">Proem</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../support/">Support</a>
+        <a href="./" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <div class="kicker">Privacy Policy</div>
+    <h1>Your papers stay on your device.</h1>
+    <p class="meta">Effective date: December 13, 2026</p>
+
+    <div class="callout">
+      <p><strong>Summary:</strong> Proem does not collect, store, track, sell, or share any personal data. No account is required, and no analytics, advertising, or third-party tracking SDKs are included in the app.</p>
+    </div>
+
+    <section>
+      <h2>1. Data Not Collected</h2>
+      <p>Proem is designed as a local-first reading tool. We do not operate a user-data backend and we do not collect:</p>
+      <ul>
+        <li>Names, email addresses, or account credentials</li>
+        <li>Your imported PDFs, LaTeX files, library lists, tags, or reading history</li>
+        <li>Your highlights, margin notes, or full-text search queries</li>
+        <li>Analytics, telemetry, usage profiles, advertising identifiers, or precise location</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. 100% On-Device Processing</h2>
+      <p>Every reading and indexing feature runs locally on your iPhone or iPad:</p>
+      <ul>
+        <li><strong>PDF Layout &amp; Equation Recognition:</strong> Bundled CoreML models run completely offline on-device.</li>
+        <li><strong>Scanned PDF OCR:</strong> Text recognition uses Apple's built-in Vision framework locally on your device.</li>
+        <li><strong>Library &amp; Full-Text Search:</strong> Papers, reading progress, highlights, margin notes, and the SQLite FTS5 search index are stored exclusively in Proem's local on-device container.</li>
+        <li><strong>Share Extension:</strong> Files or arXiv links shared into Proem are handed off locally via an iOS App Group container on the same device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. User-Initiated Network Requests (arXiv)</h2>
+      <p>Proem only accesses the network when you explicitly initiate an arXiv action — such as fetching a paper by arXiv ID or URL, searching arXiv, browsing an Explore feed inside <strong>+</strong>, tapping <em>Find on arXiv</em> on a citation, or opening an arXiv-stamped PDF to retrieve its public LaTeX source.</p>
+      <p>Those requests go directly from your device over HTTPS to public arXiv endpoints (<code>arxiv.org</code> and <code>export.arxiv.org</code>). No Proem server proxies or logs those requests. Public arXiv requests are subject to <a href="https://info.arxiv.org/help/policies/privacy_policy.html" rel="noopener noreferrer">arXiv's own privacy policy</a>.</p>
+    </section>
+
+    <section>
+      <h2>4. Managing &amp; Deleting Your Local Data</h2>
+      <p>You stay in complete control of everything stored on your device:</p>
+      <ul>
+        <li>Clear temporary equation and page render caches anytime in <strong>Settings → Storage &amp; Data → Clear Render Cache</strong>.</li>
+        <li>Delete individual or multiple papers permanently in <strong>Settings → Storage &amp; Data → Manage &amp; Delete Papers</strong> (or via swipe/long-press in Library).</li>
+        <li>Uninstalling Proem removes all local app data from your device.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this privacy policy, email us anytime at <a href="mailto:taninmiskisi05@gmail.com?subject=Proem%20Privacy">taninmiskisi05@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-row">
+      <span>© 2026 Proem</span>
+      <div class="footer-links">
+        <a href="../">Overview</a>
+        <a href="../support/">Support</a>
+        <a href="mailto:taninmiskisi05@gmail.com?subject=Proem%20Privacy">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
